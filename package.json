@@ -1,0 +1,18 @@
+{
+  "name": "@laskenta/chat-widget",
+  "version": "1.0.0",
+  "description": "Embeddable website chat widget in one script tag. No dependencies, works with any AI or support backend, streaming, FAQ fallback and WhatsApp handoff.",
+  "main": "src/chat-widget.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test test/widget.test.js",
+    "demo": "python -m http.server 8080"
+  },
+  "keywords": ["chat", "widget", "chatbot", "ai", "customer-support", "embed", "whatsapp", "vanilla-js"],
+  "author": "Laskenta Technologies Limited <support@laskentatech.pro> (https://laskentatech.pro)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Laskenta-Technologies-Limited/chat-widget-js.git"
+  }
+}
